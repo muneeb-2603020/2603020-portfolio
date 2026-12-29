@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Student Registration</title>
+</head>
+<body>
+  <!-- Navigation menu -->
+  <p><a href="index.html">Home</a> |
+     <a href="tables.html">Timetable</a> |
+     <a href="register.html">Register</a> |
+     <a href="media.html">Media</a></p>
+  <hr>
+  <h1>Student Registration Form</h1>
+
+  <form action="form_result.html" method="get">
+    <fieldset>
+      <legend>Personal Information</legend>
+      <p><label for="fullname">Full name</label>
+         <input type="text" id="fullname" name="fullname" required placeholder="Your name"></p>
+      <p><label for="email">Email</label>
+         <input type="email" id="email" name="email" required placeholder="you@students.au.edu.pk"></p>
+      <p><label for="password">Password</label>
+         <input type="password" id="password" name="password" required minlength="6"></p>
+      <p><label for="phone">Phone</label>
+         <input type="tel" id="phone" name="phone" pattern="[0-9]{11}" placeholder="03001234567"></p>
+      <p><label for="dob">Date of birth</label>
+         <input type="date" id="dob" name="dob" max="2012-12-31"></p>
+      <p><label for="color">Favourite color</label>
+         <input type="color" id="color" name="color" value="#0b3d91"></p>
+      <p><label for="website">Website</label>
+         <input type="url" id="website" name="website" placeholder="https://github.com/your-name"></p>
+      <p>Gender:
+         <input type="radio" id="male" name="gender" value="male" required> <label for="male">Male</label>
+         <input type="radio" id="female" name="gender" value="female"> <label for="female">Female</label></p>
+    </fieldset>
+
+    <fieldset>
+      <legend>Academic Information</legend>
+      <p><label for="regno">Registration no.</label>
+         <input type="text" id="regno" name="regno" value="2603020" readonly></p>
+      <p><label for="semester">Semester</label>
+         <input type="number" id="semester" name="semester" min="1" max="8" value="1"></p>
+      <p><label for="skill">Programming skill</label>
+         <input type="range" id="skill" name="skill" min="0" max="10" value="5"></p>
+      <p><label for="photo">Photo</label>
+         <input type="file" id="photo" name="photo" accept="image/*"></p>
+      <p><label for="program">Program</label>
+         <select id="program" name="program" required>
+           <option value="BSCS Evening" selected>BSCS Evening</option>
+           <option value="BSSE">BSSE</option>
+           <option value="BSAI">BSAI</option>
+         </select></p>
+      <p><label for="city">City</label>
+         <input list="cities" id="city" name="city" placeholder="Start typing">
+         <datalist id="cities">
+           <option value="Mianwali"></option>
+           <option value="Islamabad"></option>
+           <option value="Rawalpindi"></option>
+           <option value="Lahore"></option>
+         </datalist></p>
+      <p><label for="about">About you</label><br>
+         <textarea id="about" name="about" rows="4" cols="40" maxlength="200"></textarea></p>
+      <p><input type="checkbox" id="agree" name="agree" value="yes" required>
+         <label for="agree">The information is correct</label></p>
+    </fieldset>
+
+    <p>
+      <button type="submit">Submit</button>
+      <button type="reset">Reset</button>
+      <button type="submit" formtarget="_blank">Submit in new tab</button>
+    </p>
+  </form>
+</body>
+</html>

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Graphics and Media</title>
+</head>
+<body>
+  <!-- Navigation menu -->
+  <p><a href="index.html">Home</a> |
+     <a href="tables.html">Timetable</a> |
+     <a href="register.html">Register</a> |
+     <a href="media.html">Media</a></p>
+  <hr>
+  <h1>Graphics and Media</h1>
+
+  <h2>Canvas house</h2>
+  <canvas id="house" width="300" height="220">Your browser does not support canvas.</canvas>
+  <script>
+    const c = document.getElementById("house").getContext("2d");
+    c.fillStyle = "#f4d35e";
+    c.fillRect(70, 90, 160, 100);               // wall (rectangle)
+    c.beginPath();                              // roof
+    c.moveTo(60, 90); c.lineTo(150, 30); c.lineTo(240, 90); c.closePath();
+    c.fillStyle = "#c0392b"; c.fill();
+    c.fillStyle = "#0b3d91";
+    c.fillRect(135, 130, 30, 60);               // door
+    c.beginPath();
+    c.arc(260, 35, 22, 0, 2 * Math.PI);         // sun (circle)
+    c.fillStyle = "orange"; c.fill();
+    c.beginPath();
+    c.moveTo(10, 190); c.lineTo(290, 190); c.stroke();   // ground (line)
+    c.fillStyle = "black"; c.font = "16px Arial";
+    c.fillText("My House", 115, 212);
+  </script>
+
+  <h2>SVG picture</h2>
+  <svg width="300" height="200">
+    <rect x="20" y="120" width="260" height="60" fill="#2e8b57" />
+    <circle cx="60" cy="50" r="30" fill="orange" />
+    <ellipse cx="200" cy="50" rx="55" ry="22" fill="#9ecbff" />
+    <polygon points="100,120 160,60 220,120" fill="#7f8c8d" />
+    <line x1="20" y1="180" x2="280" y2="180" stroke="black" stroke-width="3" />
+    <text x="110" y="156" fill="white">My SVG</text>
+  </svg>
+
+  <h2>Video</h2>
+  <video width="320" controls poster="poster.jpg">
+    <source src="campus.mp4" type="video/mp4">
+    Your browser does not support video.
+  </video>
+
+  <h2>Audio</h2>
+  <audio controls>
+    <source src="tune.mp3" type="audio/mpeg">
+    Your browser does not support audio.
+  </audio>
+
+  <h2>My timetable page in an iframe</h2>
+  <iframe src="tables.html" title="My timetable" width="500" height="300"></iframe>
+</body>
+</html>

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Timetable and Lists</title>
+  <style>
+    .note { background-color: #fff3cd; padding: 8px; margin: 8px 0; }
+    #main-title { text-align: center; }
+  </style>
+</head>
+<body>
+  <!-- Navigation menu -->
+  <p><a href="index.html">Home</a> |
+     <a href="tables.html">Timetable</a> |
+     <a href="register.html">Register</a> |
+     <a href="media.html">Media</a></p>
+  <hr>
+  <h1 id="main-title">My Timetable and <span style="color: #c0392b;">Lists</span></h1>
+
+  <table border="1" cellpadding="6">
+    <caption>My weekly timetable (BSCS Evening)</caption>
+    <thead>
+      <tr><th>Day</th><th>2-3</th><th>3-4</th><th>4-5</th><th>5-6</th><th>6-7</th><th>7-8</th><th>8-9</th></tr>
+    </thead>
+    <tbody>
+      <tr><th>Monday</th><td>-</td><td>Advisory Class</td><td>Foundational Maths</td><td>AICT</td><td colspan="3">Fehm-e-Quran I</td></tr>
+      <tr><th>Tuesday</th><td>Pakistan Studies</td><td>Programming Fundamentals</td><td>Functional English</td><td colspan="3">Applied Physics Lab</td><td>-</td></tr>
+      <tr><th>Wednesday</th><td rowspan="3">Free</td><td>-</td><td>Foundational Maths</td><td>Applied Physics</td><td colspan="3">Programming Fundamentals Lab</td></tr>
+      <tr><th>Thursday</th><td>Foundational Maths</td><td>Pakistan Studies</td><td>Applied Physics</td><td colspan="2">Functional English</td><td>-</td></tr>
+      <tr><th>Friday</th><td>AICT</td><td>Programming Fundamentals</td><td>Programming Fundamentals</td><td colspan="3">AICT Lab</td></tr>
+    </tbody>
+    <tfoot>
+      <tr><td colspan="8">All times are PM. AICT means Applications of ICT.</td></tr>
+    </tfoot>
+  </table>
+
+  <h2>Steps to make a web page</h2>
+  <ol>
+    <li>Write the HTML code</li>
+    <li>Save the file as .html</li>
+    <li>Open it in a browser</li>
+  </ol>
+
+  <h2>My courses</h2>
+  <ul>
+    <li>Programming Fundamentals
+      <ul>
+        <li>Theory</li>
+        <li>Lab</li>
+      </ul>
+    </li>
+    <li>Applications of ICT (AICT)</li>
+    <li>Applied Physics</li>
+    <li>Foundational Maths</li>
+    <li>Functional English</li>
+    <li>Pakistan Studies</li>
+    <li>Fehm-e-Quran I</li>
+  </ul>
+
+  <h2>HTML terms</h2>
+  <dl>
+    <dt>Tag</dt><dd>A keyword in angle brackets.</dd>
+    <dt>Element</dt><dd>Opening tag, content and closing tag.</dd>
+    <dt>Attribute</dt><dd>Extra information inside the opening tag.</dd>
+  </dl>
+
+  <div class="note">Classes may change, so check the notice board.</div>
+  <div class="note">Reach class five minutes early.</div>
+
+  <p><a href="index.html">Back to Home</a></p>
+</body>
+</html>
