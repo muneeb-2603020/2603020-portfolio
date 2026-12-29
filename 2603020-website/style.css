@@ -1,0 +1,45 @@
+/* style.css - one stylesheet for all four pages */
+* { box-sizing: border-box; }
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f4f8ff;
+  line-height: 1.6;
+  margin: 0 auto;
+  max-width: 800px;
+  padding: 16px;
+}
+
+h1, h2 { color: #0b3d91; font-family: Georgia, serif; }
+h1 { text-align: center; }
+
+a:link    { color: #0b5ed7; }
+a:visited { color: #6f42c1; }
+a:hover   { color: #c0392b; }
+a:active  { color: #000000; }
+
+/* navigation menu */
+.menu { list-style: none; margin: 0 0 16px; padding: 0; background-color: #0b3d91; overflow: hidden; }
+.menu li { float: left; }
+.menu a { display: block; padding: 10px 18px; text-decoration: none; }
+.menu a:link, .menu a:visited { color: white; }
+.menu a:hover { background-color: #1d5fd1; }
+.menu a.active { background-color: #ffc107; color: black; }
+
+figure { text-align: center; }
+figure + p { text-align: center; }
+
+#main-title span { color: #c0392b; }
+.note { background-color: #fff3cd; padding: 8px; margin: 8px 0; }
+
+table { border-collapse: collapse; width: 100%; background-color: white; }
+th, td { border: 1px solid #999999; padding: 8px; }
+thead th { background-color: #0b3d91; color: white; }
+tbody tr:nth-child(even) { background-color: #e8f0ff; }
+tbody tr:hover { background-color: #fff0b3; }
+
+fieldset { border: 2px solid #0b3d91; border-radius: 8px; margin-bottom: 16px; }
+input, select, textarea, button { padding: 6px; }
+input:focus, select:focus, textarea:focus { outline: 3px solid #ffc107; }
+
+canvas, svg, iframe, video { background-color: white; max-width: 100%; }
